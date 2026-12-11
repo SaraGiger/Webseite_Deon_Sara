@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="Seiten.css">
+</head>
+<body>
+<div class="container">
+<div class="Logo"><img src="SD-Technologie.png" alt="Logo"></div>
+
+<nav>
+<div class="Hompage"><a href="index.html">Home</a></div>
+<div class="Produkte"><a href="Produkte.html">Produkte</a></div>
+<div class="Reviews"><a href="Reviews.html">Reviews</a></div>
+<div class="ueber-uns"><a href="ueber-uns.html">über uns</a></div>
+</nav>
+
+<div class="Bildshop"></div>
+<main class="Shopmain">
+<form action="https://blj-ict-bz.ch/formlog/" method="post" class="Formular">
+<fieldset>
+<h1>Ihre Bestellung</h1>
+<fieldset>
+    <legend><strong>Persönliche Angaben</strong></legend>
+    <label class="Titel" for="Anrede">Anrede</label>
+    <select name="Anrede" id="Anrede">
+    <option value="Herr">Herr</option>
+    <option value="Frau">Frau</option>
+    <option value="Divers">Divers</option>
+    </select><br>
+
+    <label class="Titel" for="Vorname">Vorname</label>
+    <input type="text" name="Vorname" id="Vorname"><br>
+    
+    <label class="Titel" for="Nachname">Nachname</label>
+    <input type="text" name="Nachname" id="Nachname"><br>
+    
+    <label class="Titel" for="E-Mail">E-Mail *</label>
+    <input type="email" name="E-Mail" id="E-Mail" required><br>
+    
+    <label class="Titel" for="Strasse">Strasse</label>
+    <input type="text" name="Strasse" id="Strasse"><br>
+    
+    <label class="Titel" for="PLZ">PLZ</label>
+    <input type="text" name="PLZ" id="PLZ"><br>
+    
+    <label class="Titel" for="Ort">Ort</label>
+    <input type="text" name="Ort" id="Ort"><br>
+    
+    <label class="Titel" for="Telefonnummer">Telefonnummer *</label>
+    <input type="tel" name="Telefonnummer" id="Telefonnummer" required><br>
+</fieldset>
+<fieldset>
+<legend><strong>Produkt Angaben</strong></legend>
+<p >Welches Produkt:</p>
+<input type="checkbox" name="Welches Produkt" value="SD-Technologie-Monitor" id="SD-Technologie-Monitor">
+<label for="SD-Technologie-Monitor" >SD-Technologie-Monitor (299.-)</label><br>
+<label class="Titel" for="Menge">Anzahl/Stückzahl:</label>
+<input type="number" name="Menge" id="Menge" min="0" max="20" value="0"><br>
+<input type="checkbox" name="Welches Produkt" value="SD-Technologie-Maus" id="SD-Technologie-Maus">
+<label for="SD-Technologie-Maus" >SD-Technologie-Maus (59.-)</label><br>
+<label class="Titel" for="Menge">Anzahl/Stückzahl:</label>
+<input type="number" name="Menge" id="Menge" min="0" max="20" value="0"><br>
+<input type="checkbox" name="Welches Produkt" value="SD-Technologie-Tastatur" id="SD-Technologie-Tastatur">
+<label for="SD-Technologie-Tastatur" >SD-Technologie-Tastatur (89.-)</label><br>
+<label class="Titel" for="Menge">Anzahl/Stückzahl:</label>
+<input type="number" name="Menge" id="Menge" min="0" max="20" value="0"><br>
+<input type="checkbox" name="Welches Produkt" value="SD-Technologie-PC" id="SD-Technologie-PC">
+<label for="SD-Technologie-PC" >SD-Technologie-PC (1'499.-)</label><br>
+<label class="Titel" for="Menge">Anzahl/Stückzahl:</label>
+<input type="number" name="Menge" id="Menge" min="0" max="20" value="0"><br>
+<br>
+
+<label class="Titel" for="Bezahlung">Zahlungsmethode*</label>
+<select name="Bezahlung" id="Bezahlung" required>
+<option value="Rechnung">Rechnung</option>
+<option value="Twint">Twint</option>
+<option value="Kreditkarte">Kreditkarte</option>
+</select><br><br>
+<label class="Titel" for="Bemerkung">Bemerkungen zur Bestellung:</label><br>
+<textarea name="Bemerkung" id="Bemerkung" rows="4" cols="40" placeholder="Optional: Lieferhinweise oder Fragen...">    
+</textarea>
+</fieldset>
+
+<fieldset>
+<legend><strong>Abschluss</strong></legend>
+<input type="checkbox" name="AGB" id="AGB" required>
+<label for="AGB">Ich akzeptiere die <a href="Datenschutzerklärung.html">Datenschutzerklärung</a> und AGB. *</label>
+</fieldset>
+<button class="reset" type="reset">Zurücksetzen</button>
+<button class="Abgeben" type="submit">Formular absenden</button>
+</fieldset>
+</form>
+</main>
+
+<footer>
+<div class="Datenschutzerklärung"><a href="Datenschutzerklärung.html">Datenschutzerklärung</a></div>
+<div class="Impressum"><a href="impressum.html">Impressum</a></div>
+<div class="Kontakt"><p><strong>Kontakt:</strong><br>
+SD Technologie<br>
+Max Muster<br>
+Musterstrasse 22<br>
+6010 Kriens<br>
+Schweiz<br>
+Tel: 041 921 00 00<br>
+<a href="mailto@sluz.ch">mailto@sluz.ch</a><br>
+Montag - Freitag von 8:00 - 17:00 Uhr<br>
+Samstag und Sonntag Frei
+</p></div>
+</footer>
+
+</div>
+</body>
+</html>

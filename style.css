@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    text-align: center;
+}
+
+.Extra {background-color: rgb(220, 228, 254); text-align: left; padding: 20px;}
+.impressumtitel {text-decoration: underline;}
+.container {
+min-height: 100vh;
+padding: 10px;
+background-color: rgb(157, 180, 255);
+gap: 10px;
+display: grid;
+grid-template-columns: 200px auto;
+grid-template-rows: 180px 70px 1fr auto;
+grid-template-areas: "Logo Header"
+                     "Navi Navi"
+                     "Main Main"
+                     "Footer Footer";
+}
+.Logo {grid-area: Logo; background-color: rgb(220, 228, 254);}
+
+header {
+    grid-area: Header;
+    background-image: url("https://i.pinimg.com/1200x/fd/82/64/fd826489dbc78b65100671cfa72154fb.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    color: white;
+    font-size: 56px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black;
+}
+
+nav {grid-area: Navi;
+background-color: rgb(220, 228, 254);
+display: flex; 
+flex-direction: row; 
+justify-content: space-evenly; 
+padding-top: 20px; 
+font-size: larger; font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(9, 32, 95);
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase; 
+    letter-spacing: 1.5px;
+    padding: 8px 4px;
+}
+
+main {grid-area: Main;
+    background-image: url("https://i.pinimg.com/736x/50/fe/76/50fe7660cc6afdafa6e2f2b021f50d36.jpg");
+    background-size: cover;
+    color: white;
+    font-size: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+}
+
+
+footer {grid-area: Footer; background-color: rgb(220, 228, 254);
+padding: 15px; display: flex; flex-direction: row; justify-content: space-around;}
+a:hover {Color: #ffd000}
+.Datenschutzerklärung {padding-top: 100px; font-size:x-large;}
+.Impressum {padding-top: 100px; font-size:x-large;}
+
+.Logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;  
+}
+.Logo, header, nav, main, footer {
+    border-radius: 10px;
+}
+.HFormat {display: inline;}
+
+
+@media screen and (max-width: 800px) {
+.HFormat {display: block;}
+header {
+    font-size: 34px;
+}
+}
+
+@media screen and (max-width: 600px) {
+.container {
+grid-template-columns: 1fr;
+grid-template-rows: auto;
+grid-template-areas: "Logo"
+                     "Header"
+                     "Navi"
+                     "Main"
+                     "Footer";                    
+}
+header {
+    font-size: 28px;
+}
+.Logo {max-height: 200px; }
+nav { 
+padding-top: 10px;
+padding-bottom: 10px; 
+flex-direction: column; gap: 8px;
+}
+footer {display: flex; flex-direction: column;}
+.Datenschutzerklärung {padding-top: 50px;}
+.Impressum {padding-top: 50px; padding-bottom: 50px;}
+main { font-size: 30px; }
+}
